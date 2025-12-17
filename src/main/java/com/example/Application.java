@@ -8,7 +8,9 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-@StyleSheet(Lumo.STYLESHEET) // or Aura.STYLESHEET
+@StyleSheet(Lumo.STYLESHEET) // Use Aura.STYLESHEET to use Aura instead
+@StyleSheet(Lumo.UTILITY_STYLESHEET)
+@StyleSheet("styles.css") // Your custom styles
 public class Application implements AppShellConfigurator {
 
     public static void main(String[] args) {
