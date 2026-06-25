@@ -10,13 +10,13 @@
 
     <properties>
         <java.version>25</java.version>
-        <vaadin.version>25.1.1</vaadin.version>
+        <vaadin.version>25.2.0</vaadin.version>
     </properties>
 
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.0.5</version>
+        <version>4.1.0</version>
         <relativePath/>
     </parent>
     <dependencyManagement>
@@ -64,9 +64,9 @@
             <scope>test</scope>
         </dependency>
         <dependency>
-           <groupId>com.vaadin</groupId>
-           <artifactId>browserless-test-junit6</artifactId>
-           <scope>test</scope>
+            <groupId>com.vaadin</groupId>
+            <artifactId>browserless-test-junit6</artifactId>
+            <scope>test</scope>
         </dependency>
     </dependencies>
 
